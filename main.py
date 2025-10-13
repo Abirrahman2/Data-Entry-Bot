@@ -3,6 +3,7 @@ import json
 from dotenv import load_dotenv
 import psycopg2
 from google import genai
+from google.genai import types
 def connect_db():
     load_dotenv()
     DB_NAME=os.getenv('DB_NAME')
@@ -64,8 +65,47 @@ def insert_invoice_data(db_conn, data, status):
             db_conn.rollback()
             print(f"data insertion failed:  {e}")
             return False
+
+
 def extract_data_with_ai(file_content, client):
-    pass
+
+
+    response_schema = types.Schema(
+        type=types.Type.OBJECT,
+        properties={
+            'invoice_number': types.Schema(type=types.Type.STRING,
+                                           description="The unique invoice or document identifier."),
+            'client_name': types.Schema(type=types.Type.STRING, description="The name of the client or company."),
+            'total_amount': types.Schema(type=types.Type.STRING,
+                                         description="The total monetary amount, including currency symbol if present.")
+        },
+        required=['invoice_number', 'client_name', 'total_amount']
+    )
+
+
+    system_instruction = (
+        "You are an expert data extraction bot designed to parse financial documents. "
+        "Your only job is to extract the 'invoice_number', 'client_name', and 'total_amount' "
+        "from the provided text and return the result strictly as a single JSON object."
+    )
+
+    try:
+        response = client.models.generate_content(
+            model='gemini-2.5-flash',
+            contents=[file_content],
+            config=types.GenerateContentConfig(
+                system_instruction=system_instruction,
+                response_mime_type="application/json",
+                response_schema=response_schema
+            )
+        )
+
+        extracted_data = json.loads(response.text)
+        return extracted_data
+
+    except Exception as e:
+        print(f"Extraction Error: {e}")
+        return None
 
 def process_data(db_conn, data_json, file_name):
     pass
