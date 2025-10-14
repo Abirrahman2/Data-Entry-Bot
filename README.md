@@ -7,13 +7,16 @@
 
 ## Files
 ### Good Text File
-<img width="672" height="53" alt="goodtxt" src="https://github.com/user-attachments/assets/1e85f020-94d8-40c4-bd21-fae9b7a54751" />
+<img width="672" height="53" alt="goodtxt" src="https://github.com/user-attachments/assets/53dd021d-14e5-4aa1-8236-5dd4d9c762b3" />
+
 
 ### Normal Text File
-<img width="680" height="62" alt="normaltxt" src="https://github.com/user-attachments/assets/a2d4f1b6-7705-4cf5-a4b7-dae4b7bd2d0d" />
+<img width="680" height="62" alt="normaltxt" src="https://github.com/user-attachments/assets/49df148d-9be6-4db4-9e84-13172dcc5922" />
+
 
 ### Error Text File
-<img width="661" height="62" alt="errortxt" src="https://github.com/user-attachments/assets/c632257b-1938-42a4-9b25-f2456a682160" />
+<img width="661" height="62" alt="errortxt" src="https://github.com/user-attachments/assets/7d9bb04f-fcd6-405a-a9d5-b008414450cb" />
+
 
 
 ## Database Before Integration
@@ -22,4 +25,5 @@
 
 
 ## Database After Integration
-<img width="1032" height="852" alt="automation_bot2" src="https://github.com/user-attachments/assets/c1499a96-1522-4a35-bfcb-3517ef222c0b" />
+
+<img width="1132" height="816" alt="automation_bot2" src="https://github.com/user-attachments/assets/e36c379a-3cce-4c81-babe-31141a7d52b4" />
