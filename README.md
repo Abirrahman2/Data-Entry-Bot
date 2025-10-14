@@ -7,17 +7,17 @@
 
 ## Files
 ### Good Text File
-<img width="672" height="53" alt="goodtxt" src="https://github.com/user-attachments/assets/53dd021d-14e5-4aa1-8236-5dd4d9c762b3" />
+<img width="668" height="48" alt="goodtxt" src="https://github.com/user-attachments/assets/bca0bac0-3995-4ac0-a1a7-3281dbdb107d" />
+
 
 
 ### Normal Text File
-<img width="680" height="62" alt="normaltxt" src="https://github.com/user-attachments/assets/49df148d-9be6-4db4-9e84-13172dcc5922" />
+<img width="651" height="49" alt="normaltxt" src="https://github.com/user-attachments/assets/736da031-1c5c-45e0-8c2e-63f5041e8882" />
+
 
 
 ### Error Text File
-<img width="661" height="62" alt="errortxt" src="https://github.com/user-attachments/assets/7d9bb04f-fcd6-405a-a9d5-b008414450cb" />
-
-
+<img width="677" height="51" alt="errortxt" src="https://github.com/user-attachments/assets/1faf0e12-c7c5-4c0c-b696-40f3c59d8da5" />
 
 ## Database Before Integration
 
