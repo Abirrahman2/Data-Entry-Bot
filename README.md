@@ -6,6 +6,11 @@
 * Database: PostgreSQL ,uses rollback to guarantee only complete, valid data is written.
 
 ## Files
+### Good Text File
+
+### Normal Text File
+
+### Error Text File
 
 
 ## Database Before Integration
