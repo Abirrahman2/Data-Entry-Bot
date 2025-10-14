@@ -1,0 +1,3 @@
+error: Total amount '' is not a valid number.
+INVID:INV-101
+INVID:B102-INV
