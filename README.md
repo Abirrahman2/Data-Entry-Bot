@@ -6,12 +6,12 @@
 * Database: PostgreSQL ,uses rollback to guarantee only complete, valid data is written.
 
 ## Files
-### Good Text File
+### Good Text Files
 <img width="668" height="48" alt="goodtxt" src="https://github.com/user-attachments/assets/bca0bac0-3995-4ac0-a1a7-3281dbdb107d" />
 
 
 
-### Normal Text File
+### Normal Text Files
 <img width="651" height="49" alt="normaltxt" src="https://github.com/user-attachments/assets/736da031-1c5c-45e0-8c2e-63f5041e8882" />
 
 
